@@ -1,0 +1,44 @@
+{
+  "agent_name": "Host Assistant Agent",
+  "agent_id": "699be093419f90a626c41a14",
+  "description": "Assists property hosts with smart pricing suggestions, demand predictions, property improvement tips, and visibility strategies.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "pricing_suggestions": [
+      {
+        "suggestion": "string",
+        "reasoning": "string",
+        "priority": "string"
+      }
+    ],
+    "improvement_tips": [
+      {
+        "tip": "string",
+        "impact": "string",
+        "priority": "string"
+      }
+    ],
+    "has_suggestions": "boolean"
+  },
+  "example_response": {
+    "message": "Advisory response to the host",
+    "pricing_suggestions": [
+      {
+        "suggestion": "sample string",
+        "reasoning": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "improvement_tips": [
+      {
+        "tip": "sample string",
+        "impact": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "has_suggestions": false
+  }
+}

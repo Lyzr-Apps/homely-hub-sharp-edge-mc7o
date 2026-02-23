@@ -1,0 +1,32 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "699be093419f90a626c41a12",
+  "description": "Handles booking queries, cancellations, and refund explanations. Responds politely and efficiently.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "category": "string",
+    "resolved": "boolean",
+    "escalated": "boolean",
+    "faq_items": [
+      {
+        "question": "string",
+        "answer": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "message": "Support response to the customer",
+    "category": "Query category: booking, cancellation, refund, complaint, general",
+    "resolved": false,
+    "escalated": false,
+    "faq_items": [
+      {
+        "question": "sample string",
+        "answer": "sample string"
+      }
+    ]
+  }
+}

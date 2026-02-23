@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "travel_planner": {
+      "agent_id": "699be053419f90a626c419d6",
+      "name": "Travel Planner Agent"
+    },
+    "property_recommendation": {
+      "agent_id": "699be09253a334d5ec0bf197",
+      "name": "Property Recommendation Agent"
+    },
+    "budget_optimization": {
+      "agent_id": "699be092336f11cbaf47f265",
+      "name": "Budget Optimization Agent"
+    },
+    "customer_support": {
+      "agent_id": "699be093419f90a626c41a12",
+      "name": "Customer Support Agent"
+    },
+    "host_assistant": {
+      "agent_id": "699be093419f90a626c41a14",
+      "name": "Host Assistant Agent"
+    },
+    "analytics_insights": {
+      "agent_id": "699be0937edd52ed49053ad7",
+      "name": "Analytics & Insights Agent"
+    }
+  }
+}

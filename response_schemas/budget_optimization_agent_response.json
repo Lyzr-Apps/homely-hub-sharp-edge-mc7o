@@ -1,0 +1,46 @@
+{
+  "agent_name": "Budget Optimization Agent",
+  "agent_id": "699be092336f11cbaf47f265",
+  "description": "Breaks down user budget into stay, travel, food, and miscellaneous categories. Suggests cost-effective alternatives and smart trade-offs.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "budget_breakdown": [
+      {
+        "category": "string",
+        "amount": "string",
+        "percentage": "number",
+        "tips": "string"
+      }
+    ],
+    "savings_tips": [
+      {
+        "tip": "string",
+        "potential_savings": "string"
+      }
+    ],
+    "budget_score": "number",
+    "has_breakdown": "boolean"
+  },
+  "example_response": {
+    "message": "Conversational response about the budget analysis",
+    "budget_breakdown": [
+      {
+        "category": "sample string",
+        "amount": "sample string",
+        "percentage": 0,
+        "tips": "sample string"
+      }
+    ],
+    "savings_tips": [
+      {
+        "tip": "sample string",
+        "potential_savings": "sample string"
+      }
+    ],
+    "budget_score": 0,
+    "has_breakdown": false
+  }
+}

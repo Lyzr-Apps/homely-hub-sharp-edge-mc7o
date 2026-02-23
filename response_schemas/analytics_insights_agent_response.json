@@ -1,0 +1,42 @@
+{
+  "agent_name": "Analytics & Insights Agent",
+  "agent_id": "699be0937edd52ed49053ad7",
+  "description": "Analyzes platform booking trends, seasonal demand, and popular locations. Generates summaries for data-driven decisions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "trends": [
+      {
+        "trend": "string",
+        "detail": "string",
+        "impact": "string"
+      }
+    ],
+    "popular_locations": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "has_insights": "boolean"
+  },
+  "example_response": {
+    "message": "Analytics narrative response",
+    "trends": [
+      {
+        "trend": "sample string",
+        "detail": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "popular_locations": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "has_insights": false
+  }
+}

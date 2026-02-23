@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "travel_planner", "type": "Agent", "label": "Travel Planner Agent", "nodeCategory": "agent"},
+    {"id": "property_recommendation", "type": "Agent", "label": "Property Recommendation Agent", "nodeCategory": "agent"},
+    {"id": "budget_optimization", "type": "Agent", "label": "Budget Optimization Agent", "nodeCategory": "agent"},
+    {"id": "customer_support", "type": "Agent", "label": "Customer Support Agent", "nodeCategory": "agent"},
+    {"id": "host_assistant", "type": "Agent", "label": "Host Assistant Agent", "nodeCategory": "agent"},
+    {"id": "analytics_insights", "type": "Agent", "label": "Analytics & Insights Agent", "nodeCategory": "agent"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "travel_planner"},
+    {"source": "input_node", "target": "property_recommendation"},
+    {"source": "input_node", "target": "budget_optimization"},
+    {"source": "input_node", "target": "customer_support"},
+    {"source": "input_node", "target": "host_assistant"},
+    {"source": "input_node", "target": "analytics_insights"}
+  ]
+}

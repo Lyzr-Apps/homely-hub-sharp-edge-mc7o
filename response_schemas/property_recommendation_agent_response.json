@@ -1,0 +1,44 @@
+{
+  "agent_name": "Property Recommendation Agent",
+  "agent_id": "699be09253a334d5ec0bf197",
+  "description": "Recommends properties based on budget, group size, safety, comfort, and reviews. Ranks properties with relevance scoring and explains recommendation reasoning.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "properties": [
+      {
+        "name": "string",
+        "type": "string",
+        "price_per_night": "string",
+        "rating": "number",
+        "relevance_score": "number",
+        "amenities": [
+          "string"
+        ],
+        "neighborhood": "string",
+        "why_recommended": "string"
+      }
+    ],
+    "has_recommendations": "boolean"
+  },
+  "example_response": {
+    "message": "Conversational response to the user",
+    "properties": [
+      {
+        "name": "sample string",
+        "type": "sample string",
+        "price_per_night": "sample string",
+        "rating": 0,
+        "relevance_score": 0,
+        "amenities": [
+          "sample string"
+        ],
+        "neighborhood": "sample string",
+        "why_recommended": "sample string"
+      }
+    ],
+    "has_recommendations": false
+  }
+}

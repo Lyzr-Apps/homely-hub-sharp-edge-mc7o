@@ -1,0 +1,44 @@
+{
+  "agent_name": "Travel Planner Agent",
+  "agent_id": "699be053419f90a626c419d6",
+  "description": "Converses with guests to collect travel dates, budget, purpose, and location preferences. Generates day-wise itineraries with nearby attractions and best areas to stay.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "itinerary": [
+      {
+        "day": "number",
+        "title": "string",
+        "morning": "string",
+        "afternoon": "string",
+        "evening": "string",
+        "area": "string",
+        "tips": "string"
+      }
+    ],
+    "suggested_areas": [
+      "string"
+    ],
+    "has_itinerary": "boolean"
+  },
+  "example_response": {
+    "message": "The conversational response to the user",
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "sample string",
+        "morning": "sample string",
+        "afternoon": "sample string",
+        "evening": "sample string",
+        "area": "sample string",
+        "tips": "sample string"
+      }
+    ],
+    "suggested_areas": [
+      "sample string"
+    ],
+    "has_itinerary": false
+  }
+}
